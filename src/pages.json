@@ -1,0 +1,112 @@
+{
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+		"^u-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+		"^up-(.*)": "uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
+	"pages": [
+		{
+			"path": "pages/homePage/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/personalHome/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/finance/index",
+			"style": {
+				"navigationBarTitleText": "理财"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "财富中心"
+			}
+		},
+		{
+			"path": "pages/fund/index",
+			"style": {
+				"navigationBarTitleText": "基金"
+			}
+		},
+		{
+			"path": "pages/social/index",
+			"style": {
+				"navigationBarTitleText": "社保"
+			}
+		},
+		{
+			"path": "pages/credit/index",
+			"style": {
+				"navigationBarTitleText": "信用卡"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#666666",
+		"selectedColor": "#007aff",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/homePage/index",
+				"text": "首页",
+				"iconPath": "static/home.png",
+				"selectedIconPath": "static/home.png"
+			},
+			{
+				"pagePath": "pages/finance/index",
+				"text": "理财",
+				"iconPath": "static/finance.png",
+				"selectedIconPath": "static/finance.png"
+			},
+			{
+				"pagePath": "pages/fund/index",
+				"text": "基金",
+				"iconPath": "static/fund.png",
+				"selectedIconPath": "static/fund.png"
+			},
+			{
+				"pagePath": "pages/credit/index",
+				"text": "信用卡",
+				"iconPath": "static/credit.png",
+				"selectedIconPath": "static/credit.png"
+			},
+			{
+				"pagePath": "pages/personalHome/index",
+				"text": "我的",
+				"iconPath": "static/my.png",
+				"selectedIconPath": "static/my.png"
+			}
+		]
+	},
+	// "globalStyle": {
+	// 	"navigationBarTextStyle": "black",
+	// 	"navigationBarTitleText": "财富中心",
+	// 	"navigationBarBackgroundColor": "#F8F8F8",
+	// 	"backgroundColor": "#F8F8F8"
+	// }
+	"globalStyle": {
+			"navigationBarTextStyle": "black",
+			"backgroundColorBottom":"#aadffb",
+			"navigationBarTitleText": "演示",
+			"navigationBarBackgroundColor": "#48bbf8",
+			"backgroundColor": "#f1f7fb",
+			"usingComponents":{
+				"collapse-tree-item":"/components/collapse-tree-item"
+			},
+			"renderingMode": "seperated", // 仅微信小程序，webrtc 无法正常时尝试强制关闭同层渲染
+			"pageOrientation": "portrait", //横屏配置，全局屏幕旋转设置(仅 APP/微信/QQ小程序)，支持 auto / portrait / landscape
+			"rpxCalcMaxDeviceWidth": 960,
+			"rpxCalcBaseDeviceWidth": 375,
+			"rpxCalcIncludeWidth": 750
+		}
+}

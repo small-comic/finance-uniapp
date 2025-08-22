@@ -1,0 +1,56 @@
+/* Flex 布局相关样式 */
+.u-flex, .up-flex {
+  /* #ifndef APP-NVUE */
+  display: flex;
+  /* #endif */
+}
+
+.u-flex-row, .up-flex-row {
+  /* #ifndef APP-NVUE */
+  display: flex;
+  /* #endif */
+  flex-direction: row;
+}
+
+.u-flex-column, .up-flex-column {
+  /* #ifndef APP-NVUE */
+  display: flex;
+  /* #endif */
+  flex-direction: column;
+}
+
+.u-justify-center, .up-justify-center {
+  justify-content: center;
+}
+
+.u-justify-between, .up-justify-between {
+  justify-content: space-between;
+}
+
+.u-justify-around, .up-justify-around {
+  justify-content: space-around;
+}
+
+.u-justify-start, .up-justify-start {
+  justify-content: flex-start;
+}
+
+.u-justify-end, .up-justify-end {
+  justify-content: flex-end;
+}
+
+.u-align-center, .up-align-center {
+  align-items: center;
+}
+
+.u-align-start, .up-align-start {
+  align-items: flex-start;
+}
+
+.u-align-end, .up-align-end {
+  align-items: flex-end;
+}
+
+.u-flex-1, .up-flex-1 {
+  flex: 1;
+}
