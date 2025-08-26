@@ -1,6 +1,6 @@
 // @import '@/uni_modules/uni-scss/variables.scss';
-@import '../node_modules/uview-plus/theme.scss';
-@import '../node_modules/uview-plus/index.scss';
+@import 'uview-plus/theme.scss';
+@import 'uview-plus/index.scss';
 
 /**
  * 这里是uni-app内置的常用样式变量
@@ -81,16 +81,120 @@ $uni-font-size-paragraph: 15px;
 
 /* Note: Removed button background override that was causing primary button styles to fail */
 
-/* 强制修复 uview-plus 按钮样式 */
-.u-button--primary, .up-button--primary {
-	color: #fff !important;
-	background-color: #3c9cff !important;
-	border-color: #3c9cff !important;
-	border-width: 1px !important;
-	border-style: solid !important;
-}
+/* 完整修复 uview-plus 按钮样式 */
 
-/* 确保按钮文字颜色正确 */
-.u-button--primary .u-button__text, .up-button--primary .u-button__text {
-	color: #fff !important;
-}
+/* 基础按钮样式 */
+// .u-button, .up-button {
+// 	position: relative;
+// 	border: 0;
+// 	display: inline-flex;
+// 	align-items: center;
+// 	justify-content: center;
+// 	box-sizing: border-box;
+// 	padding: 0 15px;
+// 	font-size: 16px;
+// 	height: 40px;
+// 	line-height: 1;
+// 	text-align: center;
+// 	text-decoration: none;
+// 	overflow: hidden;
+// 	cursor: pointer;
+// 	transition: all 0.3s;
+// 	border-radius: 3px;
+// }
+
+// /* Primary 按钮样式 */
+// .u-button--primary, .up-button--primary {
+// 	color: #fff !important;
+// 	background-color: #3c9cff !important;
+// 	border-color: #3c9cff !important;
+// 	border-width: 1px !important;
+// 	border-style: solid !important;
+// }
+
+// /* Success 按钮样式 */
+// .u-button--success, .up-button--success {
+// 	color: #fff !important;
+// 	background-color: #5ac725 !important;
+// 	border-color: #5ac725 !important;
+// 	border-width: 1px !important;
+// 	border-style: solid !important;
+// }
+
+// /* Error 按钮样式 */
+// .u-button--error, .up-button--error {
+// 	color: #fff !important;
+// 	background-color: #f56c6c !important;
+// 	border-color: #f56c6c !important;
+// 	border-width: 1px !important;
+// 	border-style: solid !important;
+// }
+
+// /* Warning 按钮样式 */
+// .u-button--warning, .up-button--warning {
+// 	color: #fff !important;
+// 	background-color: #f9ae3d !important;
+// 	border-color: #f9ae3d !important;
+// 	border-width: 1px !important;
+// 	border-style: solid !important;
+// }
+
+// /* Info 按钮样式 */
+// .u-button--info, .up-button--info {
+// 	color: #fff !important;
+// 	background-color: #909399 !important;
+// 	border-color: #909399 !important;
+// 	border-width: 1px !important;
+// 	border-style: solid !important;
+// }
+
+// /* Default 按钮样式 */
+// .u-button--default, .up-button--default {
+// 	color: #323233 !important;
+// 	background-color: #fff !important;
+// 	border-color: #ebedf0 !important;
+// 	border-width: 1px !important;
+// 	border-style: solid !important;
+// }
+
+// /* 确保按钮文字颜色正确 */
+// .u-button--primary .u-button__text, .up-button--primary .u-button__text {
+// 	color: #fff !important;
+// }
+
+// .u-button--success .u-button__text, .up-button--success .u-button__text {
+// 	color: #fff !important;
+// }
+
+// .u-button--error .u-button__text, .up-button--error .u-button__text {
+// 	color: #fff !important;
+// }
+
+// .u-button--warning .u-button__text, .up-button--warning .u-button__text {
+// 	color: #fff !important;
+// }
+
+// .u-button--info .u-button__text, .up-button--info .u-button__text {
+// 	color: #fff !important;
+// }
+
+// .u-button--default .u-button__text, .up-button--default .u-button__text {
+// 	color: #323233 !important;
+// }
+
+// /* 按钮加载状态 */
+// .u-button--loading, .up-button--loading {
+// 	opacity: 0.6;
+// 	pointer-events: none;
+// }
+
+// /* 按钮圆角样式 */
+// .u-button--circle, .up-button--circle {
+// 	border-radius: 100px !important;
+// }
+
+// /* 按钮禁用状态 */
+// .u-button--disabled, .up-button--disabled {
+// 	opacity: 0.5;
+// 	pointer-events: none;
+// }

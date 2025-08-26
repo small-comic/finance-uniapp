@@ -1,6 +1,5 @@
 <template>
 	<view class="page">
-
 		<view class="content">
 			<!-- 注意，如果需要兼容微信小程序，最好通过setRules方法设置rules规则 -->
 			<up-form labelPosition="left" :model="loginForm" :rules="rules" ref="userForm" :labelWidth="80">
@@ -15,10 +14,10 @@
 						:labelSize="12" v-model:checked="aloneChecked" />
 				</up-form-item>
 
-				<!-- <up-button type="primary" shape="circle" color="#3c9cff">确定</up-button> -->
-				<up-button type="primary" shape="circle" >确定</up-button>
-				<!-- <up-button type="primary" shape="circle" :plain="true" text="注册" /> -->
-				<up-icon name="order" />
+				<up-button type="primary" shape="circle" @click="handelLogin" color="#3c9cff">登录</up-button>
+				<up-button class="register_btn" type="primary" shape="circle" :plain="true" text="注册" />
+				
+				<up-toast ref="uToastRef"></up-toast>
 			</up-form>
 		</view>
 
@@ -28,8 +27,10 @@
 <script lang="ts" setup>
 	import { ref, reactive, toRefs } from 'vue'
 
-	const userForm = ref()
+	const userForm = ref(null)
 	const aloneChecked = ref(false)
+	// 创建响应式数据  
+	const show = ref(true);
 	const state = reactive({
 		showSex: false,
 		loginForm: {
@@ -57,15 +58,26 @@
 	})
 
 	const { loginForm, rules } = toRefs(state)
+	const uToastRef = ref(null)
+	const handelLogin = () => {
+		 userForm.value.validate().then(valid => {  
+		    if (!valid) {  
+			  uni.$u.toast('校验失败')
+		    }  
+		  }).catch(() => {  
+		    // 处理验证错误  
+		    uni.$u.toast('校验失败')
+		  });  
+		// uToastRef.value.show({
+		// 	type: 'error',
+		// icon: false,
+		// title: '失败主题',
+		// message: "一弦一柱思华年",
+		// iconUrl: 'https://uview-plus.jiangruyi.com/resources/toast/error.png',
+		// });
+	}
 </script>
 
 <style lang="scss">
-	.page {
-		min-height: 100vh;
-		background-color: #f8f8f8;
-	}
-
-	.content {
-		padding: 16rpx;
-	}
+	@import "./index.scss"
 </style>

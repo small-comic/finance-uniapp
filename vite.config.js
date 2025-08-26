@@ -19,7 +19,7 @@ export default defineConfig(({ mode }) => {
     css: {
       preprocessorOptions: {
         scss: {
-          additionalData: ''
+          additionalData: `@import "uview-plus/theme.scss";`
         }
       }
     }
