@@ -1,5 +1,5 @@
 <template>
-	<view class="page">
+	<page>
 		<u-navbar title="基金" fixed></u-navbar>
 		<view class="content">
 			<u-cell-group>
@@ -10,7 +10,7 @@
 				</u-cell>
 			</u-cell-group>
 		</view>
-	</view>
+	</page>
 </template>
 
 <script lang="ts" setup>

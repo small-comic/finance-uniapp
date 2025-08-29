@@ -3,7 +3,8 @@
 		"autoscan": true,
 		"custom": {
 		"^u-(.*)": "uview-plus/components/u-$1/u-$1.vue",
-		"^up-(.*)": "uview-plus/components/u-$1/u-$1.vue"
+		"^up-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+		"^ThemedCard$": "@/components/page/ThemedCard/index.vue"
 		}
 	},
 	"pages": [
@@ -48,6 +49,12 @@
 			"style": {
 				"navigationBarTitleText": "信用卡"
 			}
+		},
+		{
+			"path": "pages/theme/index",
+			"style": {
+				"navigationBarTitleText": "主题设置"
+			}
 		}
 	],
 	"tabBar": {
@@ -88,12 +95,6 @@
 			}
 		]
 	},
-	// "globalStyle": {
-	// 	"navigationBarTextStyle": "black",
-	// 	"navigationBarTitleText": "财富中心",
-	// 	"navigationBarBackgroundColor": "#F8F8F8",
-	// 	"backgroundColor": "#F8F8F8"
-	// }
 	"globalStyle": {
 			"navigationBarTextStyle": "black",
 			"backgroundColorBottom":"#aadffb",
@@ -103,8 +104,8 @@
 			"usingComponents":{
 				"collapse-tree-item":"/components/collapse-tree-item"
 			},
-			"renderingMode": "seperated", // 仅微信小程序，webrtc 无法正常时尝试强制关闭同层渲染
-			"pageOrientation": "portrait", //横屏配置，全局屏幕旋转设置(仅 APP/微信/QQ小程序)，支持 auto / portrait / landscape
+			"renderingMode": "seperated",
+			"pageOrientation": "portrait",
 			"rpxCalcMaxDeviceWidth": 960,
 			"rpxCalcBaseDeviceWidth": 375,
 			"rpxCalcIncludeWidth": 750

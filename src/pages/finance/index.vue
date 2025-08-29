@@ -1,5 +1,5 @@
 <template>
-	<view class="page">
+	<page>
 		<u-navbar title="理财" fixed></u-navbar>
 		<view class="content">
 			<u-grid :col="2" :border="false">
@@ -10,7 +10,7 @@
 				</u-grid-item>
 			</u-grid>
 		</view>
-	</view>
+	</page>
 </template>
 
 <script lang="ts" setup>

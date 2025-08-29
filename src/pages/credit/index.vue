@@ -1,5 +1,5 @@
 <template>
-	<view class="page">
+	<page>
 		<u-navbar title="信用卡" fixed></u-navbar>
 		<view class="content">
 			<u-cell-group>
@@ -13,7 +13,7 @@
 				</view>
 			</u-modal>
 		</view>
-	</view>
+	</page>
 </template>
 
 <script lang="ts" setup>
@@ -24,7 +24,6 @@ const openReminder = () => { show.value = true }
 </script>
 
 <style lang="scss">
-.page { min-height: 100vh; background-color: #f8f8f8; }
 .content { padding: 16rpx; }
 </style>
 
