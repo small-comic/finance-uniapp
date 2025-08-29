@@ -1,5 +1,5 @@
 <template>
-  <view class="theme-page">
+  <view class="page">
     <view class="header">
       <text class="title">主题设置</text>
       <text class="subtitle">当前主题: {{ themeInfo.name }}</text>

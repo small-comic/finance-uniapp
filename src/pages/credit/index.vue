@@ -1,5 +1,5 @@
 <template>
-	<page>
+	<view class="page">
 		<u-navbar title="信用卡" fixed></u-navbar>
 		<view class="content">
 			<u-cell-group>
@@ -13,7 +13,7 @@
 				</view>
 			</u-modal>
 		</view>
-	</page>
+	</view>
 </template>
 
 <script lang="ts" setup>

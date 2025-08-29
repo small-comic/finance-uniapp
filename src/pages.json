@@ -4,7 +4,9 @@
 		"custom": {
 		"^u-(.*)": "uview-plus/components/u-$1/u-$1.vue",
 		"^up-(.*)": "uview-plus/components/u-$1/u-$1.vue",
-		"^ThemedCard$": "@/components/page/ThemedCard/index.vue"
+		"^ThemedCard$": "@/components/page/ThemedCard/index.vue",
+		"^ProductCard$": "@/components/page/ProductCard/index.vue",
+		"^QuickEntry$": "@/components/page/QuickEntry/index.vue"
 		}
 	},
 	"pages": [

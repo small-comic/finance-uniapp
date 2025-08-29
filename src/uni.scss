@@ -113,10 +113,13 @@ $uni-font-size-paragraph: 15px;
 	}
 	
 	/* 全局样式 */
-	page {
+	.page {
+		  padding: 32rpx;
+		  min-height: 100vh;
 	  background-color: var(--color-background);
 	  color: var(--color-text);
 	  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+	  font-size: clamp(12px,5vw,30px);
 	  transition: background-color 0.3s ease, color 0.3s ease;
 	}
 	

@@ -1,5 +1,5 @@
 <template>
-	<page>
+	 <view class="page">
 		<u-navbar title="基金" fixed></u-navbar>
 		<view class="content">
 			<u-cell-group>
@@ -10,7 +10,7 @@
 				</u-cell>
 			</u-cell-group>
 		</view>
-	</page>
+	</view>
 </template>
 
 <script lang="ts" setup>
@@ -25,7 +25,6 @@ const funds = ref<FundItem[]>([
 </script>
 
 <style lang="scss">
-.page { min-height: 100vh; background-color: #f8f8f8; }
 .content { padding: 16rpx; }
 </style>
 
